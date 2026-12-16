@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "label_version": "1.0",
+  "task_type": "single_label_classification",
+  "labels": [
+    {
+      "id": 0,
+      "name": "general",
+      "description": "Stable knowledge, conversation, explanation, or writing"
+    },
+    {
+      "id": 1,
+      "name": "notes",
+      "description": "Retrieval from the user's personal knowledge base"
+    },
+    {
+      "id": 2,
+      "name": "online",
+      "description": "Web search or current information"
+    },
+    {
+      "id": 3,
+      "name": "webpage",
+      "description": "Reading or analyzing a specified webpage"
+    },
+    {
+      "id": 4,
+      "name": "code",
+      "description": "Executing code, complex calculations, or data analysis"
+    },
+    {
+      "id": 5,
+      "name": "image",
+      "description": "Generating a creative image"
+    },
+    {
+      "id": 6,
+      "name": "diagram",
+      "description": "Generating a diagram such as a flowchart or sequence diagram"
+    },
+    {
+      "id": 7,
+      "name": "automated_task",
+      "description": "Creating a scheduled or recurring Khoj task"
+    },
+    {
+      "id": 8,
+      "name": "research",
+      "description": "Systematic multistep research"
+    },
+    {
+      "id": 9,
+      "name": "operator",
+      "description": "Supported computer interaction on the user's behalf"
+    },
+    {
+      "id": 10,
+      "name": "other",
+      "description": "Classifier abstention for requests unsuitable for independent routing"
+    }
+  ]
+}

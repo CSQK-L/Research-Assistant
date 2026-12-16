@@ -1,0 +1,386 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+    :root {
+        --background: 220.00 23.08% 97.45%;
+        --foreground: 215.00 27.91% 16.86%;
+        --card-foreground: 215.00 27.91% 16.86%;
+        --popover-foreground: 215.00 27.91% 16.86%;
+        --secondary-foreground: 215.00 27.91% 16.86%;
+        --sidebar-foreground: 215.00 27.91% 16.86%;
+        --card: 0.00 0.00% 100.00%;
+        --popover: 0.00 0.00% 100.00%;
+        --frosted-background-color: 0.00 0.00% 100.00%;
+        --primary: 210.00 49.30% 27.84%;
+        --accent-foreground: 210.00 49.30% 27.84%;
+        --sidebar-primary: 210.00 49.30% 27.84%;
+        --sidebar-accent-foreground: 210.00 49.30% 27.84%;
+        --primary-foreground: 0.00 0.00% 100.00%;
+        --destructive-foreground: 0.00 0.00% 100.00%;
+        --sidebar-primary-foreground: 0.00 0.00% 100.00%;
+        --sidebar-background: 216.00 26.32% 96.27%;
+        --accent: 210.00 50.00% 92.16%;
+        --sidebar-accent: 210.00 50.00% 92.16%;
+        --secondary: 216.00 26.32% 96.27%;
+        --muted: 216.00 26.32% 96.27%;
+        --muted-foreground: 214.74 18.81% 39.61%;
+        --destructive: 0.00 73.71% 41.76%;
+        --border: 214.29 31.82% 91.37%;
+        --input: 214.29 31.82% 91.37%;
+        --sidebar-border: 214.29 31.82% 91.37%;
+        --ring: 209.64 33.60% 48.43%;
+        --sidebar-ring: 209.64 33.60% 48.43%;
+        --success: 142.43 71.81% 29.22%;
+        --border-color: hsl(var(--border));
+        --radius: 0.5rem;
+        --font-family: var(--font-noto-sans), var(--font-noto-sans-arabic), sans-serif !important;
+
+        /* Imported from Highlight.js */
+        pre code.hljs {
+            display: block;
+            overflow-x: auto;
+            padding: 1em;
+        }
+
+        code.hljs {
+            padding: 3px 5px;
+        }
+
+        /*!
+            Theme: GitHub
+            Description: Light theme as seen on github.com
+            Author: github.com
+            Maintainer: @Hirse
+            Updated: 2021-05-15
+
+            Outdated base version: https://github.com/primer/github-syntax-light
+            Current colors taken from GitHub's CSS
+          */
+        .hljs {
+            color: #24292e;
+            background: #ffffff;
+        }
+
+        .hljs-doctag,
+        .hljs-keyword,
+        .hljs-meta .hljs-keyword,
+        .hljs-template-tag,
+        .hljs-template-variable,
+        .hljs-type,
+        .hljs-variable.language_ {
+            /* prettylights-syntax-keyword */
+            color: #d73a49;
+        }
+
+        .hljs-title,
+        .hljs-title.class_,
+        .hljs-title.class_.inherited__,
+        .hljs-title.function_ {
+            /* prettylights-syntax-entity */
+            color: #6f42c1;
+        }
+
+        .hljs-attr,
+        .hljs-attribute,
+        .hljs-literal,
+        .hljs-meta,
+        .hljs-number,
+        .hljs-operator,
+        .hljs-variable,
+        .hljs-selector-attr,
+        .hljs-selector-class,
+        .hljs-selector-id {
+            /* prettylights-syntax-constant */
+            color: #005cc5;
+        }
+
+        .hljs-regexp,
+        .hljs-string,
+        .hljs-meta .hljs-string {
+            /* prettylights-syntax-string */
+            color: #032f62;
+        }
+
+        .hljs-built_in,
+        .hljs-symbol {
+            /* prettylights-syntax-variable */
+            color: #e36209;
+        }
+
+        .hljs-comment,
+        .hljs-code,
+        .hljs-formula {
+            /* prettylights-syntax-comment */
+            color: #6a737d;
+        }
+
+        .hljs-name,
+        .hljs-quote,
+        .hljs-selector-tag,
+        .hljs-selector-pseudo {
+            /* prettylights-syntax-entity-tag */
+            color: #22863a;
+        }
+
+        .hljs-subst {
+            /* prettylights-syntax-storage-modifier-import */
+            color: #24292e;
+        }
+
+        .hljs-section {
+            /* prettylights-syntax-markup-heading */
+            color: #005cc5;
+            font-weight: bold;
+        }
+
+        .hljs-bullet {
+            /* prettylights-syntax-markup-list */
+            color: #735c0f;
+        }
+
+        .hljs-emphasis {
+            /* prettylights-syntax-markup-italic */
+            color: #24292e;
+            font-style: italic;
+        }
+
+        .hljs-strong {
+            /* prettylights-syntax-markup-bold */
+            color: #24292e;
+            font-weight: bold;
+        }
+
+        .hljs-addition {
+            /* prettylights-syntax-markup-inserted */
+            color: #22863a;
+            background-color: #f0fff4;
+        }
+
+        .hljs-deletion {
+            /* prettylights-syntax-markup-deleted */
+            color: #b31d28;
+            background-color: #ffeef0;
+        }
+
+        .hljs-char.escape_,
+        .hljs-link,
+        .hljs-params,
+        .hljs-property,
+        .hljs-punctuation,
+        .hljs-tag {
+            /* purposely ignored */
+        }
+
+    }
+
+    .dark {
+        --background: 220.91 39.29% 10.98%;
+        --foreground: 220.00 13.04% 90.98%;
+        --card-foreground: 220.00 13.04% 90.98%;
+        --popover-foreground: 220.00 13.04% 90.98%;
+        --secondary-foreground: 220.00 13.04% 90.98%;
+        --sidebar-foreground: 220.00 13.04% 90.98%;
+        --card: 215.00 27.91% 16.86%;
+        --popover: 215.00 27.91% 16.86%;
+        --frosted-background-color: 215.00 27.91% 16.86%;
+        --primary: 211.30 46.94% 71.18%;
+        --accent-foreground: 211.30 46.94% 71.18%;
+        --sidebar-primary: 211.30 46.94% 71.18%;
+        --sidebar-accent-foreground: 211.30 46.94% 71.18%;
+        --primary-foreground: 220.91 39.29% 10.98%;
+        --destructive-foreground: 220.91 39.29% 10.98%;
+        --sidebar-primary-foreground: 220.91 39.29% 10.98%;
+        --sidebar-background: 220.71 37.84% 14.51%;
+        --accent: 212.73 34.92% 24.71%;
+        --sidebar-accent: 212.73 34.92% 24.71%;
+        --secondary: 215.00 27.91% 16.86%;
+        --muted: 215.00 27.91% 16.86%;
+        --muted-foreground: 215.17 22.83% 75.10%;
+        --destructive: 0.00 93.55% 81.76%;
+        --border: 216.92 19.12% 26.67%;
+        --input: 216.92 19.12% 26.67%;
+        --sidebar-border: 216.92 19.12% 26.67%;
+        --ring: 210.37 45.76% 65.29%;
+        --sidebar-ring: 210.37 45.76% 65.29%;
+        --success: 141.71 76.64% 73.14%;
+        --border-color: hsl(var(--border));
+
+        /* Imported from highlight.js */
+        pre code.hljs {
+            display: block;
+            overflow-x: auto;
+            padding: 1em;
+        }
+
+        code.hljs {
+            padding: 3px 5px;
+        }
+
+        /*!
+            Theme: GitHub Dark
+            Description: Dark theme as seen on github.com
+            Author: github.com
+            Maintainer: @Hirse
+            Updated: 2021-05-15
+
+            Outdated base version: https://github.com/primer/github-syntax-dark
+            Current colors taken from GitHub's CSS
+          */
+        .hljs {
+            color: #c9d1d9;
+            background: #0d1117;
+        }
+
+        .hljs-doctag,
+        .hljs-keyword,
+        .hljs-meta .hljs-keyword,
+        .hljs-template-tag,
+        .hljs-template-variable,
+        .hljs-type,
+        .hljs-variable.language_ {
+            /* prettylights-syntax-keyword */
+            color: #ff7b72;
+        }
+
+        .hljs-title,
+        .hljs-title.class_,
+        .hljs-title.class_.inherited__,
+        .hljs-title.function_ {
+            /* prettylights-syntax-entity */
+            color: #d2a8ff;
+        }
+
+        .hljs-attr,
+        .hljs-attribute,
+        .hljs-literal,
+        .hljs-meta,
+        .hljs-number,
+        .hljs-operator,
+        .hljs-variable,
+        .hljs-selector-attr,
+        .hljs-selector-class,
+        .hljs-selector-id {
+            /* prettylights-syntax-constant */
+            color: #79c0ff;
+        }
+
+        .hljs-regexp,
+        .hljs-string,
+        .hljs-meta .hljs-string {
+            /* prettylights-syntax-string */
+            color: #a5d6ff;
+        }
+
+        .hljs-built_in,
+        .hljs-symbol {
+            /* prettylights-syntax-variable */
+            color: #ffa657;
+        }
+
+        .hljs-comment,
+        .hljs-code,
+        .hljs-formula {
+            /* prettylights-syntax-comment */
+            color: #8b949e;
+        }
+
+        .hljs-name,
+        .hljs-quote,
+        .hljs-selector-tag,
+        .hljs-selector-pseudo {
+            /* prettylights-syntax-entity-tag */
+            color: #7ee787;
+        }
+
+        .hljs-subst {
+            /* prettylights-syntax-storage-modifier-import */
+            color: #c9d1d9;
+        }
+
+        .hljs-section {
+            /* prettylights-syntax-markup-heading */
+            color: #1f6feb;
+            font-weight: bold;
+        }
+
+        .hljs-bullet {
+            /* prettylights-syntax-markup-list */
+            color: #f2cc60;
+        }
+
+        .hljs-emphasis {
+            /* prettylights-syntax-markup-italic */
+            color: #c9d1d9;
+            font-style: italic;
+        }
+
+        .hljs-strong {
+            /* prettylights-syntax-markup-bold */
+            color: #c9d1d9;
+            font-weight: bold;
+        }
+
+        .hljs-addition {
+            /* prettylights-syntax-markup-inserted */
+            color: #aff5b4;
+            background-color: #033a16;
+        }
+
+        .hljs-deletion {
+            /* prettylights-syntax-markup-deleted */
+            color: #ffdcd7;
+            background-color: #67060c;
+        }
+
+        .hljs-char.escape_,
+        .hljs-link,
+        .hljs-params,
+        .hljs-property,
+        .hljs-punctuation,
+        .hljs-tag {
+            /* purposely ignored */
+        }
+
+    }
+}
+
+@layer base {
+    * {
+        @apply border-border;
+    }
+
+    /* Style lists by default. Overrides no list styling being applied previously. */
+    ul,
+    ol,
+    menu {
+        list-style: revert;
+        padding: revert;
+        margin: revert;
+    }
+
+    body {
+        @apply bg-background text-foreground;
+    }
+
+    h1 {
+        @apply text-4xl font-bold;
+    }
+
+    body {
+        font-family: var(--font-family);
+    }
+
+    pre code.hljs {
+        white-space: preserve;
+    }
+
+    a {
+        text-decoration: underline;
+    }
+
+    input {
+        background-color: hsla(var(--background) / 0.1);
+    }
+}

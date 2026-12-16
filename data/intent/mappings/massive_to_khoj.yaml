@@ -1,0 +1,303 @@
+schema_version: 1
+mapping_version: '1.0'
+dataset:
+  name: massive
+  version: '1.1'
+  locales:
+  - en-US
+  - zh-CN
+defaults:
+  random_seed: 42
+  max_other_train_groups_per_intent: 20
+  direct_train_review_groups_per_intent: 40
+mappings:
+  general_greet:
+    strategy: direct
+    target: general
+    reason: A greeting is ordinary conversation
+  general_joke:
+    strategy: direct
+    target: general
+    reason: A joke can be generated as conversational text
+  general_quirky:
+    strategy: review
+    candidates:
+    - general
+    - other
+    reason: Unusual requests may be conversational or require unsupported actions
+  qa_definition:
+    strategy: direct
+    target: general
+    reason: Definitions are usually stable knowledge
+  qa_factoid:
+    strategy: review
+    candidates:
+    - general
+    - online
+    reason: Facts may be stable or require a current source
+  qa_maths:
+    strategy: review
+    candidates:
+    - general
+    - code
+    reason: May call for explanation or code execution
+  qa_currency:
+    strategy: review
+    candidates:
+    - general
+    - online
+    - code
+    reason: May be conceptual, require current rates, or require calculation
+  qa_stock:
+    strategy: review
+    candidates:
+    - general
+    - online
+    reason: May request a concept explanation or a current quote
+  cooking_recipe:
+    strategy: review
+    candidates:
+    - general
+    - online
+    reason: May ask for a generic recipe or one to be found online
+  cooking_query:
+    strategy: review
+    candidates:
+    - general
+    - online
+    reason: May ask for cooking knowledge or external lookup
+  weather_query:
+    strategy: direct
+    target: online
+    reason: Weather generally requires current information
+  news_query:
+    strategy: direct
+    target: online
+    reason: News generally requires current information
+  recommendation_events:
+    strategy: review
+    candidates:
+    - online
+    - general
+    reason: May require current events listings or general suggestions
+  recommendation_locations:
+    strategy: review
+    candidates:
+    - online
+    - general
+    reason: May require local listings or general suggestions
+  recommendation_movies:
+    strategy: review
+    candidates:
+    - online
+    - general
+    reason: May require current availability or general suggestions
+  transport_traffic:
+    strategy: direct
+    target: online
+    reason: Traffic generally requires current information
+  transport_query:
+    strategy: review
+    candidates:
+    - online
+    - general
+    reason: May require live schedules or general travel information
+  transport_ticket:
+    strategy: review
+    candidates:
+    - online
+    - other
+    reason: May request ticket information or an unsupported purchase
+  transport_taxi:
+    strategy: sample_other
+    target: other
+    reason: Dispatching a taxi is outside V1 independent routing
+  datetime_query:
+    strategy: review
+    candidates:
+    - general
+    - other
+    reason: May ask about date concepts or a device-specific clock
+  datetime_convert:
+    strategy: review
+    candidates:
+    - general
+    - code
+    - other
+    reason: May ask for explanation, computation, or context-dependent conversion
+  alarm_set:
+    strategy: review
+    candidates:
+    - automated_task
+    - other
+    reason: Distinguish Khoj scheduling from unsupported device alarms
+  alarm_query:
+    strategy: sample_other
+    target: other
+    reason: Managing device alarms is outside V1 independent routing
+  alarm_remove:
+    strategy: sample_other
+    target: other
+    reason: Managing device alarms is outside V1 independent routing
+  calendar_set:
+    strategy: review
+    candidates:
+    - automated_task
+    - other
+    reason: Distinguish Khoj scheduling from external calendar modification
+  calendar_query:
+    strategy: sample_other
+    target: other
+    reason: Reading or removing external calendar entries is outside V1 independent
+      routing
+  calendar_remove:
+    strategy: sample_other
+    target: other
+    reason: Reading or removing external calendar entries is outside V1 independent
+      routing
+  email_addcontact:
+    strategy: sample_other
+    target: other
+    reason: Accessing or modifying a mail account is outside V1 independent routing
+  email_query:
+    strategy: sample_other
+    target: other
+    reason: Accessing or modifying a mail account is outside V1 independent routing
+  email_querycontact:
+    strategy: sample_other
+    target: other
+    reason: Accessing or modifying a mail account is outside V1 independent routing
+  email_sendemail:
+    strategy: sample_other
+    target: other
+    reason: Accessing or modifying a mail account is outside V1 independent routing
+  lists_createoradd:
+    strategy: sample_other
+    target: other
+    reason: Managing external lists is outside V1 independent routing
+  lists_query:
+    strategy: sample_other
+    target: other
+    reason: Managing external lists is outside V1 independent routing
+  lists_remove:
+    strategy: sample_other
+    target: other
+    reason: Managing external lists is outside V1 independent routing
+  social_post:
+    strategy: review
+    candidates:
+    - general
+    - other
+    reason: Distinguish drafting from publishing to an external account
+  social_query:
+    strategy: review
+    candidates:
+    - online
+    - other
+    reason: Distinguish public search from private account access
+  takeaway_order:
+    strategy: sample_other
+    target: other
+    reason: Placing a food delivery order is outside V1 independent routing
+  takeaway_query:
+    strategy: review
+    candidates:
+    - online
+    - general
+    - other
+    reason: May ask for current listings, general advice, or private order status
+  iot_cleaning:
+    strategy: sample_other
+    target: other
+    reason: Controlling connected home devices is outside V1 independent routing
+  iot_coffee:
+    strategy: sample_other
+    target: other
+    reason: Controlling connected home devices is outside V1 independent routing
+  iot_hue_lightchange:
+    strategy: sample_other
+    target: other
+    reason: Controlling connected home devices is outside V1 independent routing
+  iot_hue_lightdim:
+    strategy: sample_other
+    target: other
+    reason: Controlling connected home devices is outside V1 independent routing
+  iot_hue_lightoff:
+    strategy: sample_other
+    target: other
+    reason: Controlling connected home devices is outside V1 independent routing
+  iot_hue_lighton:
+    strategy: sample_other
+    target: other
+    reason: Controlling connected home devices is outside V1 independent routing
+  iot_hue_lightup:
+    strategy: sample_other
+    target: other
+    reason: Controlling connected home devices is outside V1 independent routing
+  iot_wemo_off:
+    strategy: sample_other
+    target: other
+    reason: Controlling connected home devices is outside V1 independent routing
+  iot_wemo_on:
+    strategy: sample_other
+    target: other
+    reason: Controlling connected home devices is outside V1 independent routing
+  audio_volume_down:
+    strategy: sample_other
+    target: other
+    reason: Controlling device audio is outside V1 independent routing
+  audio_volume_mute:
+    strategy: sample_other
+    target: other
+    reason: Controlling device audio is outside V1 independent routing
+  audio_volume_other:
+    strategy: sample_other
+    target: other
+    reason: Controlling device audio is outside V1 independent routing
+  audio_volume_up:
+    strategy: sample_other
+    target: other
+    reason: Controlling device audio is outside V1 independent routing
+  music_dislikeness:
+    strategy: review
+    candidates:
+    - general
+    - other
+    reason: May express an opinion or request an unsupported service action
+  music_likeness:
+    strategy: review
+    candidates:
+    - general
+    - other
+    reason: May express an opinion or request an unsupported service action
+  music_query:
+    strategy: review
+    candidates:
+    - general
+    - online
+    - other
+    reason: May ask about music knowledge, current availability, or app state
+  music_settings:
+    strategy: sample_other
+    target: other
+    reason: Changing playback service settings is outside V1 independent routing
+  play_audiobook:
+    strategy: sample_other
+    target: other
+    reason: Starting external media playback or a game is outside V1 independent routing
+  play_game:
+    strategy: sample_other
+    target: other
+    reason: Starting external media playback or a game is outside V1 independent routing
+  play_music:
+    strategy: sample_other
+    target: other
+    reason: Starting external media playback or a game is outside V1 independent routing
+  play_podcasts:
+    strategy: sample_other
+    target: other
+    reason: Starting external media playback or a game is outside V1 independent routing
+  play_radio:
+    strategy: sample_other
+    target: other
+    reason: Starting external media playback or a game is outside V1 independent routing

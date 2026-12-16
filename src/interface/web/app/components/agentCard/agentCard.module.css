@@ -1,0 +1,123 @@
+.agentPersonality p {
+    white-space: inherit;
+    overflow: hidden;
+    height: 77px;
+    line-height: 1.5;
+}
+
+div.agentPersonality {
+    text-align: left;
+    grid-column: span 3;
+    overflow: hidden;
+}
+
+button.infoButton {
+    border: none;
+    background-color: transparent !important;
+    text-align: left;
+    font-family: inherit;
+    font-size: medium;
+}
+
+.library {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    gap: 1rem;
+    padding: 1.125rem;
+    border-radius: 0.75rem;
+    box-shadow: none;
+    overflow-wrap: anywhere;
+}
+
+.library:focus-within,
+.library:hover {
+    border-color: hsl(var(--ring) / 0.6);
+}
+
+.identity {
+    display: flex;
+    align-items: center;
+    gap: 0.625rem;
+}
+
+.identity > svg,
+.identity > span {
+    width: 2.25rem;
+    height: 2.25rem;
+    margin: 0;
+    padding: 0.375rem;
+    border-radius: 0.625rem;
+    background: hsl(var(--muted));
+    flex-shrink: 0;
+}
+
+.preview {
+    display: block;
+    width: 100%;
+    text-align: left;
+    font-size: 0.875rem;
+    line-height: 1.5rem;
+    color: hsl(var(--muted-foreground));
+    border-radius: 0.25rem;
+}
+
+.preview p {
+    display: -webkit-box;
+    -webkit-line-clamp: 3;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+
+.preview:focus-visible {
+    outline: 2px solid hsl(var(--ring));
+}
+
+.library button > div > div {
+    font-size: 0.75rem;
+}
+
+.formArea {
+    flex: 1;
+    min-height: 10rem;
+    overflow-wrap: anywhere;
+}
+
+.formArea [data-radix-scroll-area-viewport] > div {
+    display: block !important;
+}
+
+.formArea [role="tabpanel"] {
+    margin-top: 1.25rem;
+}
+
+.formArea [role="tabpanel"] > div {
+    margin: 0 0 1.25rem;
+}
+
+.formArea [role="tabpanel"][id$="-basic"] {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: 1rem;
+}
+
+.formArea [role="tabpanel"][hidden] {
+    display: none;
+}
+
+.formArea [role="tabpanel"] > div:nth-child(-n + 2) {
+    grid-column: 1 / -1;
+}
+
+.formArea [cmdk-item] > svg {
+    flex-shrink: 0;
+}
+
+.formArea [cmdk-item] > div {
+    flex-wrap: wrap;
+    gap: 0.25rem;
+}
+
+.formArea [cmdk-item] > div p {
+    margin-left: 0;
+}

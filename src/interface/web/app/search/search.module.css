@@ -1,0 +1,61 @@
+.searchLayout {
+    container-type: inline-size;
+    max-width: 1280px;
+    margin: auto;
+    padding: clamp(1rem, 3vw, 2.5rem);
+}
+
+.documents:not(:empty) {
+    border: 1px solid hsl(var(--border));
+    border-radius: 0.75rem;
+    background: hsl(var(--card));
+}
+
+.row,
+.columns {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 5rem 14rem 2.5rem;
+    align-items: center;
+    gap: 1rem;
+    padding: 0.875rem 1rem;
+}
+
+.columns {
+    background: hsl(var(--muted));
+    color: hsl(var(--muted-foreground));
+    border-radius: 0.75rem 0.75rem 0 0;
+    font-size: 0.8125rem;
+    font-weight: 600;
+}
+
+.row {
+    border-top: 1px solid hsl(var(--border));
+}
+
+.row:focus-within,
+.row:hover {
+    background: hsl(var(--muted) / 0.45);
+}
+
+@container (max-width: 44rem) {
+    .columns {
+        display: none;
+    }
+    .row {
+        grid-template-columns: auto minmax(0, 1fr) 2.25rem;
+        gap: 0.5rem;
+        padding: 1rem 0.75rem;
+    }
+    .row:nth-child(2) {
+        border-top: none;
+    }
+    .row > button:first-child {
+        grid-column: 1 / 3;
+    }
+    .row > button:last-child {
+        grid-area: 1 / 3 / 3 / 4;
+    }
+    .row > span:first-of-type {
+        margin-left: 3.25rem;
+    }
+}

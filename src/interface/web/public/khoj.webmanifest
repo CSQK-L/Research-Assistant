@@ -1,0 +1,62 @@
+{
+    "id": "https://app.khoj.dev",
+    "name": "Research Assistant",
+    "short_name": "Research AI",
+    "display": "standalone",
+    "start_url": "/",
+    "scope": "/",
+    "description": "A personal AI research assistant for knowledge discovery, academic research, and scientific writing.",
+    "categories": [
+        "productivity",
+        "utilities",
+        "personalization",
+        "education"
+    ],
+    "theme_color": "#24476A",
+    "background_color": "#F7F8FA",
+    "orientation": "natural",
+    "launch_handler": {
+        "client_mode": [
+            "navigate-existing",
+            "auto"
+        ]
+    },
+    "icons": [
+        {
+            "src": "/static/assets/brand/icon-128.png",
+            "sizes": "128x128",
+            "type": "image/png",
+            "purpose": "any"
+        },
+        {
+            "src": "/static/assets/brand/icon-192.png",
+            "sizes": "192x192",
+            "type": "image/png",
+            "purpose": "any"
+        },
+        {
+            "src": "/static/assets/brand/icon-256.png",
+            "sizes": "256x256",
+            "type": "image/png",
+            "purpose": "any"
+        },
+        {
+            "src": "/static/assets/brand/icon-512.png",
+            "sizes": "512x512",
+            "type": "image/png",
+            "purpose": "any"
+        },
+        {
+            "src": "/static/assets/brand/maskable.png",
+            "sizes": "512x512",
+            "type": "image/png",
+            "purpose": "maskable"
+        },
+        {
+            "src": "/static/assets/brand/icon-1200.png",
+            "sizes": "1200x1200",
+            "type": "image/png",
+            "purpose": "any"
+        }
+    ]
+}

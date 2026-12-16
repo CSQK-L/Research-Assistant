@@ -1,0 +1,80 @@
+div.page {
+    container-type: inline-size;
+}
+.content {
+    display: grid;
+    gap: 2rem;
+    width: min(100%, 76rem);
+    margin: auto;
+    padding: clamp(1rem, 3cqw, 2.5rem) clamp(1rem, 3cqw, 2.5rem) 5rem;
+    grid-template-columns: minmax(0, 1fr);
+}
+.intro {
+    grid-column: 1 / -1;
+}
+.nav {
+    display: flex;
+    flex-wrap: wrap;
+    align-self: start;
+    gap: 0.25rem;
+    padding: 0.375rem;
+    background: hsl(var(--card));
+    border: 1px solid hsl(var(--border));
+    border-radius: 0.875rem;
+}
+.nav a {
+    padding: 0.625rem 0.75rem;
+    border-radius: 0.5rem;
+    font-size: 0.875rem;
+    color: hsl(var(--muted-foreground));
+    text-decoration: none;
+}
+.nav a:hover,
+.nav a:focus-visible {
+    background: hsl(var(--accent));
+    color: hsl(var(--primary));
+}
+.contentBody {
+    min-width: 0;
+    overflow-wrap: anywhere;
+}
+.heading {
+    font-size: 1.125rem;
+    font-weight: 600;
+    scroll-margin-top: 1.5rem;
+}
+.heading:target {
+    color: hsl(var(--primary));
+}
+.cards {
+    display: grid;
+    gap: 1rem;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 19rem), 1fr));
+}
+@container (min-width: 58rem) {
+    .content {
+        grid-template-columns: 12.5rem minmax(0, 1fr);
+    }
+    .nav {
+        position: sticky;
+        top: 1rem;
+        flex-direction: column;
+    }
+}
+
+div.phoneInput {
+    padding: 0rem;
+}
+
+:global(.dark) div.phoneInput :global(.iti__dropdown-content) {
+    --iti-dropdown-bg: hsl(var(--background));
+    --iti-hover-color: hsl(var(--accent));
+}
+
+div.phoneInput input {
+    width: 100%;
+    padding: 0.5rem;
+    border: 1px solid hsla(var(--border));
+    background-color: hsla(var(--background));
+    border-radius: 0.25rem;
+}

@@ -1,0 +1,63 @@
+div.main {
+    height: 100%;
+    color: hsla(var(--foreground));
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.suggestions {
+    max-width: 36rem;
+    margin: 3rem auto;
+    padding: 2rem 1rem;
+    border: 1px solid hsl(var(--border));
+    border-radius: 0.875rem;
+    background: hsl(var(--card));
+    color: hsl(var(--muted-foreground));
+    text-align: center;
+}
+
+div.chatBodyFull,
+div.chatBox,
+div.chatBoxBody,
+div.chatLayout {
+    min-width: 0;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+}
+
+div.chatTitleWrapper {
+    grid-template-columns: minmax(0, 1fr) auto;
+}
+
+@media print {
+    div.chatBox,
+    div.chatBoxBody,
+    div.chatLayout {
+        display: block;
+        height: auto;
+    }
+}
+
+@media screen {
+    div.main {
+        flex: 1;
+        height: 0;
+    }
+
+    div.chatLayout,
+    div.chatBox,
+    div.chatBoxBody,
+    div.chatBodyFull {
+        min-height: 0;
+        grid-template-rows: minmax(0, 1fr);
+    }
+
+    div.chatBodyFull {
+        flex: 1;
+    }
+
+    /* Size public history from the space left by the header and composer. */
+    div.chatBodyFull > div {
+        height: 100%;
+    }
+}
